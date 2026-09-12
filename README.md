@@ -21,6 +21,9 @@ Bacharelando em Engenharia de Software (4° período), UPE Campus Garanhuns.
 </div>
 
 ## 🧑‍💻 Principais projetos
+[Kanban App](https://github.com/JB-2499/kanban-app) - Aplicação web full stack para gerenciamento visual de tarefas no estilo 
+Trello. Desenvolvida com Spring Boot, Angular, PostgreSQL e Docker, permite criar, editar e mover tarefas entre colunas de status.
+
 [Projeto ficheiro](https://github.com/JB-2499/projeto_ficheiro) - Um sistema de gerenciamento de ficheiros, programado apenas 
 com o uso do Java "puro". Contém uma interface gráfica interativa e um sistema de contas de administração.
 
