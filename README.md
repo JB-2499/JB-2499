@@ -30,11 +30,6 @@ com o uso do Java "puro". Contém uma interface gráfica interativa e um sistema
 [Gerenciamento escolar](https://github.com/JB-2499/gerenciamento_escolar) - Atividade final da disciplina de Programação II. Consiste 
 em um sistema baseado em Spring Boot onde é possível registrar alunos e professores no sistema, e designá-los a turmas.
 
-## 📅 Atividade
-Devido ao rumo que o curso tomou, e ao meu próprio interesse pessoal na linguagem, voltei a dar foco para meus estudos em Java. Isto se tornou mais fácil pois será a linguagem utilizada nas disciplinas de Programação Web e Gerencia de Configuração, ambas essenciais para meu desenvolvimento profissional. Meu foco está tanto em revisitar conceitos importantes e aprimorar fraquezas persistentes desde que aprendi a programar, quanto em aprender mais sobre o Java no contexto do mercado, com Spring Boot e todo o ambiente Web.
-
-Além disso, eu continuo com meu interesse por programação em baixo nível, e o funcionamento intrínseco dos computadores. Da mesma forma que com o estudo em Java, o curso permitiu que eu resumisse meu estudo nessa área com a disciplina de Organização e Arquitetura de Computadores. Para além da disciplina, continuo estudando os conceitos relacionados ao [Rust](https://github.com/JB-2499/rust), o que está me mostrando uma nova perspectiva sobre a programação, pensando muito mais no quesito de eficiência e leveza do código. Além disso, continuo utilizando o Vim para o propósito de estudo nesse quesito, pois programar sem nenhuma ajuda da IDE, e trabalhar manualmente com o Git me permitiu não apenas utilizar comandos e funções, mas compreender o que realmente está acontecendo por trás de tudo.
-
 ## 🛜 Redes sociais
 
 <div align="left">
